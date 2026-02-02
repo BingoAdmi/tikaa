@@ -1,0 +1,8 @@
+{
+  "name": "DeRose Studio Pro",
+  "description": "A high-performance web-based video editor tailored for DeRose-style TikTok content, featuring AI-powered captioning, Fibonacci layout grids, and multi-track editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
